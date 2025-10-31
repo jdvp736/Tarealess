@@ -1,6 +1,6 @@
 header {
   background-color: #6b3e26;
-  color: #2b1d16;
+  color: #ffffff;
   padding: 1rem 2rem;
   display: flex;
   justify-content: space-between;
@@ -22,7 +22,7 @@ header nav ul {
 }
 header nav ul li a {
   text-decoration: none;
-  color: #2b1d16;
+  color: #ffffff;
   font-weight: bold;
   transition: color 0.3s ease;
 }
@@ -142,7 +142,7 @@ header nav ul li a:hover {
 }
 .cards-grid .card .card-text {
   padding: 0 1rem 1rem;
-  color: #2b1d16;
+  color: #ffffff;
   font-size: 0.95rem;
 }
 #half-panel-layout {
@@ -180,7 +180,7 @@ header nav ul li a:hover {
 }
 .half-inverted .half-content p {
   margin-bottom: 1rem;
-  color: #2b1d16;
+  color: #ffffff;
   font-size: 1rem;
 }
 .half-inverted .half-content .btn {
@@ -203,5 +203,35 @@ header nav ul li a:hover {
   }
   .half-inverted .half-inner {
     flex-direction: column;
+  }
+}
+footer {
+  background-color: #6b3e26;
+  color: #ffffff;
+  padding: 2rem 1.5rem;
+  text-align: center;
+  font-family: Arial, sans-serif;
+  font-size: 0.9rem;
+}
+footer a {
+  color: #e0a04b;
+  text-decoration: none;
+  font-weight: bold;
+  transition: color 0.3s ease;
+}
+footer a:hover {
+  color: #e7b777;
+}
+footer .footer-content {
+  max-width: 1100px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+@media (max-width: 768px) {
+  footer {
+    padding: 1.5rem 1rem;
+    font-size: 0.8rem;
   }
 }
